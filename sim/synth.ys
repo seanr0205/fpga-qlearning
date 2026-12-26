@@ -1,0 +1,4 @@
+# Resource estimate for a Xilinx 7-series part. Needs sv2v and yosys; run with "make synth".
+read_verilog -sv build/agent_core.v
+synth_xilinx -family xc7 -top agent_core -flatten
+tee -o build/stat.txt stat
